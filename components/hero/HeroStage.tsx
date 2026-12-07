@@ -32,7 +32,7 @@ export default function HeroStage() {
   }, []);
 
   return (
-    <div ref={stageRef} className="relative mx-auto aspect-[10/11] w-full max-w-[34rem]">
+    <div ref={stageRef} className="relative mx-auto aspect-[10/11] w-[86%] max-w-[26rem]">
       <div aria-hidden="true" className="absolute inset-[14%] rounded-full bg-signal/25 blur-[90px]" />
 
       <div aria-hidden="true" className="parallax lens absolute left-[7%] right-[7%] top-[4%] aspect-square" style={{ '--depth': -16 } as React.CSSProperties}>

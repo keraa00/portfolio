@@ -9,7 +9,7 @@ export default function Footer() {
         <p>
           © {new Date().getFullYear()} {site.name}
         </p>
-        <p>Designed and built by {site.firstName} with Next.js and Tailwind CSS.</p>
+        {/* <p>Designed and built by {site.firstName} with Next.js and Tailwind CSS.</p> */}
         <Link href="/#top" className="inline-flex items-center gap-1.5 hover:text-fg">
           Back to top
           <LuArrowUp aria-hidden="true" className="size-3.5" />
