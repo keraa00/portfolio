@@ -8,7 +8,7 @@ Personal site of Kerim Smajlović, a full-stack and Shopify developer at Circeus
 
 ## About
 
-Liquid glass over a slowly drifting aurora. The hero puts a cut-out portrait in front of a glass lens while order notifications from the Tender demo stores cycle past. Projects appear as live screenshots in browser frames next to receipt-style fact sheets, and each one has its own case-study page.
+Liquid glass over a slowly drifting aurora. The hero puts a cut-out portrait in front of a glass lens that follows the mouse. Projects appear as live screenshots in browser frames next to receipt-style fact sheets, and each one has its own case-study page.
 
 ## Tech stack
 
@@ -24,7 +24,7 @@ Liquid glass over a slowly drifting aurora. The hero puts a cut-out portrait in 
 ## Features
 
 - A liquid-glass dock that sits at the top on desktop and the bottom on phones, with a pill that slides to the section on screen
-- A hero with a live Sarajevo clock, mouse parallax and a stack of demo order notifications
+- A hero with a live Sarajevo clock and a cut-out portrait with mouse parallax
 - Project cards with switchable screenshots, receipt-style facts and a copyable Stripe test card
 - Case-study pages at `/work/[slug]`, statically generated, each with its own Open Graph image
 - A "Recently shipped" feed pulled from the GitHub API and refreshed hourly
