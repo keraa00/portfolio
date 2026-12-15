@@ -3,7 +3,6 @@ import { LuArrowRight } from 'react-icons/lu';
 import { experience } from '@/content/experience';
 import { projects } from '@/content/projects';
 import SectionHeading from '@/components/ui/SectionHeading';
-import RecentlyShipped from './RecentlyShipped';
 
 export default function Experience() {
   return (
@@ -70,7 +69,7 @@ export default function Experience() {
             ))}
           </ol>
 
-          <aside className="grid gap-6 lg:sticky lg:top-24" aria-label="Side projects and recent activity">
+          <aside className="grid gap-6 lg:sticky lg:top-24" aria-label="Side projects">
             <div className="glass rounded-3xl p-6">
               <p className="eyebrow">On the side</p>
               <p className="mt-3 text-sm leading-relaxed text-muted">
@@ -92,7 +91,6 @@ export default function Experience() {
                 ))}
               </ul>
             </div>
-            <RecentlyShipped />
           </aside>
         </div>
       </div>

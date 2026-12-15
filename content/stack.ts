@@ -27,7 +27,7 @@ import {
 
 /**
  * Every logo the site draws. StackSprite renders each one once as an SVG symbol;
- * the marquee and the stack grid reference them by key.
+ * the Stack section references them by key.
  * Colours are brand colours, lightened where the original is too dark on ink.
  */
 export const icons = {
@@ -59,24 +59,6 @@ export const icons = {
 export type IconKey = keyof typeof icons;
 
 export type Tech = { name: string; icon?: IconKey };
-
-export const marquee: Required<Tech>[] = [
-  { name: 'Shopify', icon: 'shopify' },
-  { name: 'Next.js', icon: 'nextjs' },
-  { name: 'React', icon: 'react' },
-  { name: 'TypeScript', icon: 'typescript' },
-  { name: 'JavaScript', icon: 'javascript' },
-  { name: 'Tailwind CSS', icon: 'tailwind' },
-  { name: 'Node.js', icon: 'nodejs' },
-  { name: 'PostgreSQL', icon: 'postgresql' },
-  { name: 'Prisma', icon: 'prisma' },
-  { name: 'Supabase', icon: 'supabase' },
-  { name: 'Stripe', icon: 'stripe' },
-  { name: 'GraphQL', icon: 'graphql' },
-  { name: 'Vite', icon: 'vite' },
-  { name: 'Vitest', icon: 'vitest' },
-  { name: 'Vercel', icon: 'vercel' },
-];
 
 export type StackGroup = {
   title: string;

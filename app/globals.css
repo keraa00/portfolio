@@ -167,14 +167,6 @@
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   }
 
-  .hero-grid {
-    background-image:
-      linear-gradient(to right, rgb(166 200 255 / 0.055) 1px, transparent 1px),
-      linear-gradient(to bottom, rgb(166 200 255 / 0.055) 1px, transparent 1px);
-    background-size: 72px 72px;
-    mask-image: radial-gradient(65% 60% at 50% 18%, #000 0%, transparent 78%);
-  }
-
   /* ---------- Liquid glass ---------- */
 
   .glass {
@@ -433,41 +425,34 @@
     color: var(--color-fg);
   }
 
-  /* ---------- Hero stage ---------- */
+  /* ---------- Hero poster ---------- */
 
-  .lens {
-    border-radius: 9999px;
-    background:
-      radial-gradient(circle at 30% 22%, rgb(166 225 255 / 0.34), transparent 36%),
-      radial-gradient(circle at 72% 86%, rgb(33 150 243 / 0.5), transparent 58%),
-      radial-gradient(circle at 50% 50%, rgb(33 150 243 / 0.2), rgb(8 20 48 / 0.45) 72%);
-    box-shadow:
-      inset 0 0 0 1px rgb(255 255 255 / 0.14),
-      inset 0 26px 60px rgb(166 225 255 / 0.16),
-      inset 0 -60px 100px rgb(5 8 20 / 0.6),
-      0 60px 160px -30px rgb(33 150 243 / 0.55);
+  /* The first name, huge and fading downward, behind the portrait. Decorative (aria-hidden). */
+  .wordmark {
+    display: block;
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: var(--wordmark-size);
+    line-height: 0.8;
+    letter-spacing: -0.03em;
+    white-space: nowrap;
+    user-select: none;
+    background: linear-gradient(
+      180deg,
+      rgb(166 225 255 / 0.5) 0%,
+      rgb(120 190 255 / 0.22) 48%,
+      rgb(33 150 243 / 0.03) 92%
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
   }
 
-  .lens__rim {
-    position: absolute;
-    inset: -2px;
-    border-radius: inherit;
-    padding: 2px;
-    background: conic-gradient(
-      from 0deg,
-      transparent 0 18%,
-      rgb(166 225 255 / 0.9) 28%,
-      transparent 40%,
-      transparent 60%,
-      rgb(33 150 243 / 0.85) 72%,
-      transparent 84%
-    );
-    -webkit-mask:
-      linear-gradient(#000 0 0) content-box,
-      linear-gradient(#000 0 0);
-    -webkit-mask-composite: xor;
-    mask-composite: exclude;
-    animation: spin 16s linear infinite;
+  /* The portrait starts partway down the wordmark, so the head overlaps its lower half.
+     Padding on the stage (not a margin on the portrait) so it can't collapse through. */
+  .poster {
+    --wordmark-size: min(30vw, 18.5rem);
+    padding-top: calc(var(--wordmark-size) * 0.38);
   }
 
   .portrait-fade {
@@ -480,28 +465,6 @@
     transition: translate 1.2s var(--ease-glide);
   }
 
-  /* ---------- Marquee ---------- */
-
-  .marquee {
-    mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent);
-  }
-
-  .marquee__track {
-    display: flex;
-    width: max-content;
-    animation: marquee 55s linear infinite;
-  }
-
-  .marquee:hover .marquee__track {
-    animation-play-state: paused;
-  }
-
-  .marquee__group {
-    display: flex;
-    gap: 0.75rem;
-    padding-right: 0.75rem;
-  }
-
   /* ---------- Browser frame ---------- */
 
   .frame {
@@ -510,21 +473,6 @@
     border: 1px solid rgb(255 255 255 / 0.08);
     background: var(--color-ink-2);
     box-shadow: 0 30px 70px -30px rgb(0 0 0 / 0.85);
-  }
-
-  /* ---------- Accordion ---------- */
-
-  .build > summary {
-    list-style: none;
-    cursor: pointer;
-  }
-
-  .build > summary::-webkit-details-marker {
-    display: none;
-  }
-
-  .build[open] .build__icon {
-    transform: rotate(45deg);
   }
 
   /* ---------- Timeline ---------- */
@@ -555,6 +503,14 @@
   .fade-up {
     animation: fade-up 0.9s var(--ease-glide) both;
     animation-delay: var(--d, 0ms);
+  }
+
+  .poster-in {
+    animation: poster-in 1.4s var(--ease-glide) both;
+  }
+
+  .rise-in {
+    animation: rise-in 1.2s var(--ease-glide) 0.15s both;
   }
 
   @supports (animation-timeline: view()) {
@@ -592,18 +548,6 @@
   }
 }
 
-@keyframes spin {
-  to {
-    transform: rotate(1turn);
-  }
-}
-
-@keyframes marquee {
-  to {
-    transform: translate3d(-50%, 0, 0);
-  }
-}
-
 /* Entrances move and sharpen but never fade from transparent:
    text stays readable for LCP and contrast checks at every frame. */
 @keyframes line-up {
@@ -628,6 +572,28 @@
   }
 }
 
+@keyframes poster-in {
+  from {
+    transform: scale(1.06);
+    filter: blur(14px);
+  }
+  to {
+    transform: none;
+    filter: none;
+  }
+}
+
+@keyframes rise-in {
+  from {
+    transform: translateY(48px);
+    filter: blur(6px);
+  }
+  to {
+    transform: none;
+    filter: none;
+  }
+}
+
 @keyframes reveal {
   from {
     transform: translateY(40px) scale(0.985);
@@ -644,20 +610,5 @@
     animation-duration: 0.001ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.001ms !important;
-  }
-
-  .marquee__track {
-    width: auto;
-    animation: none;
-  }
-
-  .marquee__group {
-    flex-wrap: wrap;
-    justify-content: center;
-    padding-right: 0;
-  }
-
-  .marquee__group + .marquee__group {
-    display: none;
   }
 }

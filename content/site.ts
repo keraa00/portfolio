@@ -9,8 +9,6 @@ export const site = {
   timeZone: 'Europe/Sarajevo',
   jobTitle: 'Shopify Developer',
   company: { name: 'Circeus', formerly: 'Shop Circle' },
-  // First day in the Shopify ecosystem; the proof strip counts years from here.
-  shopifySince: '2024-02-01',
   spokenLanguages: [
     { name: 'Bosnian', level: 'native' },
     { name: 'English', level: 'professional working proficiency' },
@@ -29,12 +27,8 @@ export const navLinks = [
   { id: 'contact', label: 'Contact' },
 ] as const;
 
-/** Whole years since `iso`, floored. */
-export function yearsSince(iso: string, now = new Date()) {
-  const start = new Date(iso);
-  let years = now.getFullYear() - start.getFullYear();
-  if (now.getMonth() < start.getMonth() || (now.getMonth() === start.getMonth() && now.getDate() < start.getDate())) {
-    years -= 1;
-  }
-  return Math.max(years, 0);
-}
+/** The two numbers pinned beside the hero portrait. */
+export const heroCallouts = [
+  { value: '120,000+', label: 'merchants on the Shopify apps I support' },
+  { value: 'Thousands', label: 'of 5-star merchant reviews' },
+] as const;

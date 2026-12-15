@@ -8,7 +8,7 @@ Personal site of Kerim Smajlović, a full-stack and Shopify developer at Circeus
 
 ## About
 
-Liquid glass over a slowly drifting aurora. The hero puts a cut-out portrait in front of a glass lens that follows the mouse. Projects appear as live screenshots in browser frames next to receipt-style fact sheets, and each one has its own case-study page.
+Liquid glass over a slowly drifting aurora. The hero is a poster: the first name set huge across the page, with a cut-out portrait standing in front of it. Projects appear as live screenshots in browser frames next to receipt-style fact sheets, and each one has its own case-study page.
 
 ## Tech stack
 
@@ -24,10 +24,10 @@ Liquid glass over a slowly drifting aurora. The hero puts a cut-out portrait in 
 ## Features
 
 - A liquid-glass dock that sits at the top on desktop and the bottom on phones, with a pill that slides to the section on screen
-- A hero with a live Sarajevo clock and a cut-out portrait with mouse parallax
+- A poster hero with a live Sarajevo clock and a cut-out portrait in front of a giant wordmark, with mouse parallax
 - Project cards with switchable screenshots, receipt-style facts and a copyable Stripe test card
 - Case-study pages at `/work/[slug]`, statically generated, each with its own Open Graph image
-- A "Recently shipped" feed pulled from the GitHub API and refreshed hourly
+- An experience timeline of glass cards, with side projects linked alongside
 - Open Graph image, favicons, `sitemap.xml`, `robots.txt` and JSON-LD, all generated in code
 - Every animation is reduced or switched off when the visitor prefers reduced motion
 
@@ -37,11 +37,11 @@ All copy lives in typed files under `content/`, separate from the components:
 
 | File | What it holds |
 |---|---|
-| `content/site.ts` | Name, role, email, socials, location, spoken languages |
+| `content/site.ts` | Name, role, email, socials, location, spoken languages, the two hero callouts |
 | `content/projects.ts` | Featured projects, their case studies, and the "More builds" list |
 | `content/experience.ts` | Roles and highlights |
-| `content/stack.ts` | Marquee logos and the grouped stack |
-| `content/principles.ts` | The "How I build" cards and the hero proof strip |
+| `content/stack.ts` | Logos and the grouped stack |
+| `content/principles.ts` | The "How I build" cards |
 
 Screenshots live in `public/work/`, and the cut-out portrait in `public/images/`. The fonts and portrait used for generated images are in `assets/`.
 
@@ -53,8 +53,6 @@ npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000).
-
-The GitHub feed works without credentials. To raise the API rate limit in production, set a `GITHUB_TOKEN` environment variable (a fine-grained token with read-only public access is enough).
 
 ## Scripts
 

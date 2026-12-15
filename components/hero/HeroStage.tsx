@@ -3,12 +3,15 @@
 import { useEffect, useRef } from 'react';
 import Image from 'next/image';
 
-/** The cut-out portrait in front of a glass lens, with a gentle pointer parallax. */
-export default function HeroStage() {
+/**
+ * The poster: a giant wordmark with the cut-out portrait standing in front of it.
+ * The pointer nudges the two layers in opposite directions for a little depth.
+ */
+export default function HeroStage({ wordmark }: { wordmark: string }) {
   const stageRef = useRef<HTMLDivElement>(null);
 
   // Parallax: the pointer position (-1…1) goes into CSS variables; each layer
-  // moves by its own amount and CSS transitions do the easing.
+  // moves by its own --depth and CSS transitions do the easing.
   useEffect(() => {
     const stage = stageRef.current;
     if (!stage) return;
@@ -32,22 +35,26 @@ export default function HeroStage() {
   }, []);
 
   return (
-    <div ref={stageRef} className="relative mx-auto aspect-[10/11] w-[86%] max-w-[26rem]">
-      <div aria-hidden="true" className="absolute inset-[14%] rounded-full bg-signal/25 blur-[90px]" />
-
-      <div aria-hidden="true" className="parallax lens absolute left-[7%] right-[7%] top-[4%] aspect-square" style={{ '--depth': -16 } as React.CSSProperties}>
-        <span className="lens__rim" />
+    <div ref={stageRef} className="poster relative w-full">
+      <div aria-hidden="true" className="parallax absolute inset-x-0 top-0 flex justify-center" style={{ '--depth': -10 } as React.CSSProperties}>
+        <span className="wordmark poster-in">{wordmark}</span>
       </div>
 
-      <div className="parallax absolute inset-x-0 bottom-0 top-[2%] flex justify-center" style={{ '--depth': 10 } as React.CSSProperties}>
+      <div
+        aria-hidden="true"
+        className="absolute bottom-[4%] left-1/2 h-[34%] w-[min(46rem,110%)] -translate-x-1/2 rounded-[50%] bg-[radial-gradient(closest-side,rgb(33_150_243/0.34),transparent)]"
+      />
+
+      <div className="poster__portrait parallax relative z-10 mx-auto w-[min(19rem,60vw)]" style={{ '--depth': 8 } as React.CSSProperties}>
         <Image
           src="/images/kerim-cutout.webp"
           alt="Kerim Smajlović with his arms crossed"
           width={736}
           height={1033}
           loading="eager"
-          sizes="(min-width: 1024px) 420px, 75vw"
-          className="portrait-fade h-full w-auto object-contain object-bottom"
+          fetchPriority="high"
+          sizes="(min-width: 640px) 304px, 60vw"
+          className="rise-in portrait-fade h-auto w-full"
         />
       </div>
     </div>

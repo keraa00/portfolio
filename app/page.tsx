@@ -1,7 +1,5 @@
 import { site } from '@/content/site';
 import Hero from '@/components/hero/Hero';
-import ProofStrip from '@/components/sections/ProofStrip';
-import StackMarquee from '@/components/sections/StackMarquee';
 import Work from '@/components/sections/Work';
 import Experience from '@/components/sections/Experience';
 import HowIBuild from '@/components/sections/HowIBuild';
@@ -34,8 +32,6 @@ export default function Home() {
       <main id="main">
         <StackSprite />
         <Hero />
-        <ProofStrip />
-        <StackMarquee />
         <Work />
         <Experience />
         <HowIBuild />

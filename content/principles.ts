@@ -1,5 +1,3 @@
-import { site, yearsSince } from './site';
-
 export type Principle = {
   label: string;
   title: string;
@@ -31,13 +29,3 @@ export const principles: Principle[] = [
     evidence: { label: 'Tender case study', href: '/work/tender' },
   },
 ];
-
-export function getProof(now = new Date()) {
-  const years = yearsSince(site.shopifySince, now);
-  return [
-    { value: '120,000+', label: 'merchants on the Shopify apps I support' },
-    { value: `${years}+ years`, label: 'in the Shopify ecosystem' },
-    { value: 'Thousands', label: 'of 5-star merchant reviews' },
-    { value: '99', label: 'Lighthouse performance on Steepfell' },
-  ];
-}
