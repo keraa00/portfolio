@@ -17,7 +17,7 @@ export default function Stack() {
           id="stack-title"
           eyebrow="Stack"
           title="What I work with, grouped by job."
-          lede={`Each group links to the projects where you can see it in use. I work in ${languages}, with merchants and teams across time zones.`}
+          lede={`Each group links to the projects where you can see it in use. I work in ${languages}, and at Circeus I support merchants across time zones.`}
         />
 
         <ul className="mt-14 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">

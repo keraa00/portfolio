@@ -17,7 +17,7 @@ export const site = {
   linkedin: 'https://www.linkedin.com/in/kerim-smajlovi%C4%87-16a752269',
   title: 'Kerim Smajlović · Full-stack & Shopify developer',
   description:
-    'Shopify developer at Circeus in Sarajevo, customising a suite of Shopify apps used by 120,000+ merchants. I build complete commerce products, from fast storefronts to a multi-tenant platform on Stripe Connect.',
+    'Shopify developer at Circeus in Sarajevo, customising a suite of Shopify apps used by 120,000+ merchants. Outside work I build open-source demo projects, in the e-commerce ecosystem and outside it.',
 } as const;
 
 export const navLinks = [

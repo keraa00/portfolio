@@ -37,7 +37,7 @@ export default async function Image({ params }: { params: Promise<{ slug: string
         </div>
         <div style={{ display: 'flex', flexDirection: 'column' }}>
           <div style={{ fontFamily: 'Bricolage', fontSize: 150, lineHeight: 0.9, letterSpacing: -5 }}>{project.title}</div>
-          <div style={{ marginTop: 28, fontSize: 36, color: '#9aa6c0', maxWidth: 900 }}>{project.tagline}</div>
+          <div style={{ marginTop: 28, fontSize: 36, color: '#9aa6c0', maxWidth: 1000 }}>{project.tagline}</div>
         </div>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', fontFamily: 'Geist Mono', fontSize: 22 }}>
           <div style={{ color: '#c9d4ea' }}>{project.host}</div>

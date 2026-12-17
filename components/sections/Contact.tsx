@@ -25,10 +25,10 @@ export default function Contact() {
             id="contact-title"
             className="display mt-5 max-w-[15ch] text-[clamp(2.4rem,1rem+4.6vw,4.75rem)] font-bold leading-[0.96] text-fg"
           >
-            Have a store, an app or a product in mind?
+            My inbox is open.
           </h2>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted">
-            Whether it’s a Shopify customisation, a new storefront or a full product, tell me about it. I’m in{' '}
+            If a case study, a piece of code or a decision on this page caught your eye, I’m happy to talk it through. I’m in{' '}
             {site.city} on Central European Time, and I work in {site.spokenLanguages.map((l) => l.name).join(' and ')}.
           </p>
 

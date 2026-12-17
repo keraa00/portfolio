@@ -12,7 +12,7 @@ export default function Experience() {
           id="experience-title"
           eyebrow="Experience"
           title="Inside the Shopify ecosystem since 2024."
-          lede="By day I make Shopify apps work for real stores. Before that, two internships showed me how engineering teams ship."
+          lede="At Circeus I make our Shopify apps work for real stores. Before that, two internships showed me how engineering teams ship."
         />
 
         <div className="mt-14 grid grid-cols-1 items-start gap-8 lg:grid-cols-[1fr_21rem] lg:gap-10">
@@ -69,11 +69,11 @@ export default function Experience() {
             ))}
           </ol>
 
-          <aside className="grid gap-6 lg:sticky lg:top-24" aria-label="Side projects">
+          <aside className="grid gap-6 lg:sticky lg:top-24" aria-label="Personal projects">
             <div className="glass rounded-3xl p-6">
-              <p className="eyebrow">On the side</p>
+              <p className="eyebrow">Personal projects</p>
               <p className="mt-3 text-sm leading-relaxed text-muted">
-                Complete commerce products I build outside work, each with its own case study.
+                Open-source demo projects I build outside work, each with its own case study.
               </p>
               <ul className="mt-4 divide-y divide-line">
                 {projects.map((p) => (

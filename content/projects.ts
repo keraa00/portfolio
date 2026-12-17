@@ -28,17 +28,17 @@ export const projects: Project[] = [
   {
     slug: 'tender',
     title: 'Tender',
-    kind: 'Multi-tenant commerce platform',
+    kind: 'Multi-tenant commerce demo',
     year: '2026',
-    tagline: 'Open a store. Take real payments. Keep 95%.',
-    lede: 'Anyone can sign up, open a store, list products and take payments. Every store is an isolated tenant with its own catalogue, orders and Stripe account, and the platform takes a 5% commission at the moment of the charge.',
+    tagline: 'Many stores, one codebase, every cent accounted for.',
+    lede: 'A portfolio demo of a multi-tenant store builder. Sign up, open a store, list products and check out with a Stripe test card. Every store is an isolated tenant with its own catalogue, orders and Stripe account, and a 5% platform fee is split off at the moment of the charge.',
     host: 'tender-ecommerce.vercel.app',
     screens: [
       { src: '/work/tender.webp', alt: 'Tender landing page with the sale simulator splitting a $100 order', label: 'Landing', path: '/' },
       { src: '/work/tender-store.webp', alt: 'The Nordhavn Supply demo storefront on Tender', label: 'Storefront', path: '/s/nordhavn-supply' },
     ],
     receipt: [
-      { label: 'Payments', value: 'Stripe Connect, direct charges, 5% fee' },
+      { label: 'Payments', value: 'Stripe Connect in test mode, direct charges, 5% fee' },
       { label: 'Languages', value: '12, incl. right-to-left Arabic' },
       { label: 'Checkout', value: 'Address forms for 30+ countries' },
       { label: 'Seller admin', value: 'Orders, discounts, shipping, theme editor' },
@@ -106,14 +106,13 @@ export const projects: Project[] = [
       },
       {
         kind: 'list',
-        title: 'What’s next',
-        intro: 'Tender is a working demo, not a production service. Still to build:',
+        title: 'Known gaps',
+        intro: 'Tender is a portfolio demo that runs in Stripe test mode, not a commercial service. Gaps I’ve left open:',
         items: [
           'Order confirmation emails (auth emails already work).',
           'Automated tenant-isolation tests.',
           'Order history for shoppers.',
           'Rate limiting or CAPTCHA at the application level.',
-          'Live-mode payments.',
         ],
       },
     ],
@@ -277,11 +276,11 @@ export type Build = {
 export const moreBuilds: Build[] = [
   {
     title: 'Releasit COD Detector',
-    kind: 'Chrome extension',
+    kind: 'Internal support tool',
     year: '2025',
-    summary: 'Checks a Shopify store’s Releasit setup at a glance',
+    summary: 'A helper for my Releasit support work at Circeus',
     detail:
-      'A Manifest V3 extension built around my Releasit support work. Open it on any store and it shows the Shopify domain, the page type, whether the Releasit COD Form is active and which version runs, the sold-out state, and whether GemPages or PageFly built the page.',
+      'A Manifest V3 Chrome extension I made to speed up support on Releasit, one of Circeus’s Shopify apps. Open it on a merchant’s store and it shows the Shopify domain, the page type, whether the Releasit COD Form is active and which version runs, the sold-out state, and whether GemPages or PageFly built the page.',
     tags: ['JavaScript', 'Chrome MV3', 'Shopify'],
     links: [{ label: 'Source', href: 'https://github.com/keraa00/releasit-browser-extension' }],
   },

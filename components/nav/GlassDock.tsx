@@ -109,7 +109,7 @@ export default function GlassDock() {
           href={`${prefix}#contact`}
           className="hidden rounded-full bg-gradient-to-b from-[#1d74d8] to-[#1563c4] px-4 py-2 text-sm font-semibold text-white shadow-[inset_0_1px_0_rgb(255_255_255/0.3)] transition-shadow hover:shadow-[inset_0_1px_0_rgb(255_255_255/0.4),0_8px_24px_-6px_rgb(33_150_243/0.8)] md:inline-flex"
         >
-          Let’s talk
+          Say hello
         </Link>
       </div>
     </nav>

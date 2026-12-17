@@ -27,7 +27,7 @@ Liquid glass over a slowly drifting aurora. The hero is a poster: the first name
 - A poster hero with a live Sarajevo clock and a cut-out portrait in front of a giant wordmark, with mouse parallax
 - Project cards with switchable screenshots, receipt-style facts and a copyable Stripe test card
 - Case-study pages at `/work/[slug]`, statically generated, each with its own Open Graph image
-- An experience timeline of glass cards, with side projects linked alongside
+- An experience timeline of glass cards, with personal projects linked alongside
 - Open Graph image, favicons, `sitemap.xml`, `robots.txt` and JSON-LD, all generated in code
 - Every animation is reduced or switched off when the visitor prefers reduced motion
 

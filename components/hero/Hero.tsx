@@ -84,8 +84,8 @@ export default function Hero() {
 
         <p className="fade-up mt-6 max-w-2xl text-[1.0625rem] leading-relaxed text-muted" style={delay(600)}>
           I’m a Shopify developer at <span className="text-fg">{site.company.name}</span> in {site.city}, customising a
-          suite of Shopify apps used by <span className="text-fg">120,000+ merchants</span>. On my own time I build
-          complete commerce products, from fast storefronts to a multi-tenant platform that takes real Stripe payments.
+          suite of Shopify apps used by <span className="text-fg">120,000+ merchants</span>. Outside work I build
+          open-source demo projects, some in the e-commerce ecosystem and some well outside it.
         </p>
 
         <div className="fade-up mt-9 flex flex-wrap items-center justify-center gap-3" style={delay(680)}>

@@ -12,8 +12,8 @@ export default function Work() {
         <SectionHeading
           id="work-title"
           eyebrow="Selected work"
-          title="Commerce I’ve built end to end."
-          lede="All three are live. Open one, browse the catalogue and fill a cart. Tender even takes a test payment through Stripe."
+          title="Demo projects, built end to end."
+          lede="All three are live demos. Open one, browse the catalogue and fill a cart. Tender even takes a Stripe test payment."
         />
 
         <div className="mt-14 grid grid-cols-1 gap-6">
